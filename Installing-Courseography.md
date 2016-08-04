@@ -25,7 +25,7 @@ upstream  https://github.com/Courseography/courseography.git (push)
 
 Stack, which you can install [here](http://docs.haskellstack.org/en/stable/README.html). We use this to manage the installation of the Courseography project.
 
-ImageMagick, which you can install from a [binary](http://www.imagemagick.org/script/binary-releases.php) or a software repository, where you should be able to find it under the name `imagemagick`.
+ImageMagick, which you can install from a [binary](http://www.imagemagick.org/script/binary-releases.php) or a software repository, where you should be able to find it under the name `imagemagick`. On OS X, you might also need to install `librsvg` in order for ImageMagick to properly convert SVG files. If you use Homebrew, you can install both with the formula `brew install imagemagick --with-librsvg`.
 
 ### Building Courseography
 
